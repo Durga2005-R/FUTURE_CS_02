@@ -1,0 +1,15 @@
+Subject: PayPal Account Suspended
+
+Body:
+
+Dear Customer,
+
+Your PayPal account has been temporarily suspended due to unusual activity.
+
+Please confirm your account information immediately by clicking the link below.
+
+http://paypal-security-check.com
+
+If you do not verify your account within 24 hours, your account will be permanently disabled.
+
+PayPal Security Team

@@ -1,0 +1,15 @@
+Subject: Amazon Order Verification Required
+
+Body:
+
+Dear Customer,
+
+We detected a suspicious purchase attempt from your Amazon account.
+
+Please verify your identity immediately to prevent order cancellation.
+
+Verify here:
+http://amazon-account-verification.net
+
+Thank you,
+Amazon Security

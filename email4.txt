@@ -1,0 +1,14 @@
+Subject: Office365 Password Expiring
+
+Body:
+
+Dear Employee,
+
+Your Office365 password is about to expire today.
+
+Please update your password immediately to avoid losing access to your mailbox.
+
+Update Password:
+http://office365-password-reset.xyz
+
+IT Support Team

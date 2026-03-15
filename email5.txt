@@ -1,0 +1,15 @@
+Subject: Bank Account Verification Required
+
+Body:
+
+Dear Valued Customer,
+
+We noticed unusual login attempts in your bank account.
+
+To protect your account, please confirm your identity by clicking the link below.
+
+http://bank-secure-login-update.com
+
+Failure to verify will result in account suspension.
+
+Bank Security Department
